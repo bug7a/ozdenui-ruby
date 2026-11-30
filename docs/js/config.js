@@ -31,7 +31,7 @@ const CONFIG = {
 
     // *** THE GEM:
     gemName: "ozdenui",
-    version: "0.1.6",
+    version: "0.1.7",
     rubyVersion: "2.6",
     githubURL: "https://github.com/bug7a/ozdenui-ruby", // the repository of the gem ("": the GitHub button is hidden)
     rubygemsURL: "https://rubygems.org/gems/ozdenui", // the gem on RubyGems ("": its link is hidden)

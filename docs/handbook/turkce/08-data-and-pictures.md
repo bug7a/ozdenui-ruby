@@ -96,8 +96,9 @@ end
 - **`SmartTable`** yalnız görünen satırları yapar, bu yüzden çok büyük bir liste de hızlı kalır
   (`examples/csv_viewer.rb`'de 100000 satır için bir düğme vardır). Bir süzgeç kutusu ve başlıklarında sıralama vardır.
 - Bir sütun: `name` (başlığı), `dataTitle` (satırın anahtarı), `width`, `dataType` (`"string"`, `"integer"`...),
-  `sortable`. Bir sütunun anahtarları, kitin yazdığı gibi kitin adlarıdır. Değerler metin olarak gösterilir: onları
-  Ruby'de biçimlendirin (`format("%.2f", price)`).
+  `sortable`. Bir sütunun anahtarları, kitin yazdığı gibi kitin adlarıdır. Sütundaki `numberFormat` sayıları
+  biçimlendirir (`{ style: "currency", currency: "TRY", locale: "tr-TR" }`: 1200 "₺1.200,00" olur ve yine sayıya göre
+  sıralanır). Diğer değerler metin olarak gösterilir: onları Ruby'de biçimlendirin (`format("%.2f", price)`).
 - **`DataTable`** birkaç yüz satıra kadar içindir; sütunları metinlerine uyar.
 - `examples/csv_viewer.rb` bir CSV dosyasını bir SmartTable'da açar (Ruby'nin `csv` kütüphanesiyle).
 

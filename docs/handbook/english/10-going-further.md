@@ -209,7 +209,7 @@ bundle exec ruby app.rb
   not an app bundle).
 - One window for a program.
 - A callback that must answer at once can not be a block of the program, because the answer comes later: a validator,
-  a block that builds the objects of a row (`createItemView`). Format the values of a table in Ruby; the numbers of a
+  a block that builds the objects of a row (`createItemView`). Format the values of a table in Ruby (its numbers: `numberFormat`); the numbers of a
   `GraphBox` or a `Stepper` take a format text (chapter 8).
 - A file dropped on a `FilePicker` gives its name, not its path; a file chosen with a click has its path (chapter 6).
 - A bubble of a `Tooltip` shows a text, not objects of your own.

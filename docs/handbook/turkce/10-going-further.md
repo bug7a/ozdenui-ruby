@@ -209,7 +209,7 @@ bundle exec ruby app.rb
   uygulama paketi değildir).
 - Bir program için tek pencere.
 - Hemen cevap vermesi gereken bir callback programın bir bloğu olamaz, çünkü cevap sonra gelir: bir doğrulayıcı, bir
-  satırın nesnelerini kuran bir blok (`createItemView`). Bir tablonun değerlerini Ruby'de biçimlendirin; bir
+  satırın nesnelerini kuran bir blok (`createItemView`). Bir tablonun değerlerini Ruby'de biçimlendirin (sayıları: `numberFormat`); bir
   `GraphBox`'ın ya da bir `Stepper`'ın sayıları bir biçim metni alır (8. bölüm).
 - Bir `FilePicker`'a bırakılan bir dosya yolunu değil adını verir; tıklamayla seçilen bir dosyanın yolu vardır
   (6. bölüm).

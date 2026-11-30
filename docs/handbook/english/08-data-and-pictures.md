@@ -96,8 +96,9 @@ end
 - **`SmartTable`** makes only the rows that are seen, so a very big list stays fast (`examples/csv_viewer.rb` has a
   button for 100000 rows). It has a filter box and sorting on its titles.
 - A column: `name` (its title), `dataTitle` (the key of the row), `width`, `dataType` (`"string"`, `"integer"`...),
-  `sortable`. The keys of a column are the names of the kit as it writes them. The values are shown as text: format
-  them in Ruby (`format("%.2f", price)`).
+  `sortable`, `numberFormat` (the numbers of the column in a format: `{ style: "currency", currency: "USD" }` shows 1200
+  as "$1,200.00", and it still sorts by the number). The keys of a column are the names of the kit as it writes them.
+  Other values are shown as text: format them in Ruby (`format("%.2f", price)`).
 - **`DataTable`** is for up to a few hundred rows; its columns fit their texts.
 - `examples/csv_viewer.rb` opens a CSV file in a SmartTable (with the `csv` library of Ruby).
 

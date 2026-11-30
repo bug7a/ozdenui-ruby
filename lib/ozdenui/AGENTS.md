@@ -154,7 +154,9 @@ Each is a method of its name; its state is read from the program (`field.text`, 
 - A big or fast value is asked, not kept: the text of a `CodeEditor` (`editor.get_value`), the value of a
   `JsonEditor`, the selected row of a `SmartTable` (`table.measure(:selected_item_data)`).
 - The columns of a `SmartTable`: `title_data_list: [{ name: "NAME", dataTitle: "name", dataType: "string", width: 160,
-  sortable: 1 }]`; its rows: `item_data_list: rows` (Hashes), later `table.item_data_list = rows`.
+  sortable: 1 }]`; its rows: `item_data_list: rows` (Hashes), later `table.item_data_list = rows`. Numbers stay numbers
+  in the rows; a column formats them: `numberFormat: { style: "currency", currency: "USD" }` (a text you formatted,
+  "$1,200.00", sorts as a text).
 - Small helpers: `field.valid?` (shows the warning of a field, true when its text is right), `radio_value(group)` (the
   `value:` of the checked `RadioButton`), `show_hint(obj, "Copied", 1500)` (a bubble for a while),
   `log_view.writer(:info)` (an output like `$stdout`, from any thread), `obj.style_name = "dark"` (the look of one bar,
